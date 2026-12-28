@@ -314,6 +314,17 @@ function familyIdentity(record) {
   return `cosmic-expert-mechanics-${createHash('sha256').update(record.isExpert ? identity : `${identity}:non-expert`).digest('hex').slice(0, 12)}`
 }
 
+function bindRecipeConditions(record) {
+  // The non-Expert Phaenna/Oizys recipes on table 751 use standard conditions.
+  // The raw 995 flag is retained for provenance. See reports/nonexpert-condition-audit-20261228.md.
+  const usesStandardConditions = !record.isExpert
+    && record.recipeLevelTableId === 751 && record.conditionsFlag === 995
+  const bound = usesStandardConditions
+    ? { ...record, conditionsFlag: 15, sourceConditionsFlag: record.conditionsFlag }
+    : record
+  return { ...bound, mechanicsFamilyId: familyIdentity(bound) }
+}
+
 function normalizeRecipe(row, missionIds, missionIdentities) {
   const fields = row.fields
   if (typeof fields?.IsExpert !== 'boolean') throw new Error(`Recipe ${row.row_id} lacks IsExpert`)
@@ -394,7 +405,7 @@ function normalizeRecipe(row, missionIds, missionIdentities) {
   if (record.requiredQuality > record.qualityMax) {
     throw new Error(`Recipe ${record.recipeId} required quality exceeds quality maximum`)
   }
-  return { ...record, mechanicsFamilyId: familyIdentity(record) }
+  return bindRecipeConditions(record)
 }
 
 function sha256(value) {

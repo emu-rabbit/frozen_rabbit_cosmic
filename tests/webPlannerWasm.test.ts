@@ -4,11 +4,13 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { COSMIC_EXPERT_SCENARIO_DATA, cosmicExpertScenarioDataByRecipeId } from '@frozen-rabbit-expert/data'
 import {
+  ACTIONS,
   previewAction,
   applyObservedOutcome,
   createInitialCraftState,
   type CraftActionId,
   type CrafterProfile,
+  type MaterialCondition,
 } from '@frozen-rabbit-expert/domain'
 import {
   parsePlannerReply,
@@ -116,10 +118,10 @@ describe('time-budgeted Web planner boundary', () => {
     expect(reset.action).not.toBeNull()
   }, 15000)
 
-  it('covers all 25 added mechanics families in bounded closed loops', async () => {
+  it('covers the non-Expert EX and EX+ mechanics families in bounded closed loops', async () => {
     const families = [...new Map(COSMIC_EXPERT_SCENARIO_DATA.filter(s => s.recipe.isExpert === false && s.missionNamesEn.some(name => /^EX(?:\+)?:/.test(name)))
       .map(s => [s.recipe.recipeFamilyId, s])).values()]
-    expect(families).toHaveLength(25)
+    expect(families).toHaveLength(24)
     const exports = await loadWasm()
     const results: { recipe: number; family: string; outcome: string; colored: boolean; terminal: string; quality: number; qualityMax: number; actions: number }[] = []
     for (const scenario of families) {
@@ -153,8 +155,57 @@ describe('time-budgeted Web planner boundary', () => {
       worlds: ['all-normal', 'cyclic-declared-random-colors'],
       results,
     }, null, 2) + '\n')
-    expect(results).toHaveLength(50)
+    expect(results).toHaveLength(48)
   }, 60000)
+
+  it('solves Lightning Rod Stabilizer without waiting for Pliant and consumes a reported Excellent', async () => {
+    const scenario = cosmicExpertScenarioDataByRecipeId(37105)!
+    const { recipe } = scenario
+    const crafter: CrafterProfile = { level: 100, craftsmanship: 5408, control: 5237, maxCp: 722 }
+    const exports = await loadWasm()
+    const mixedTape: readonly MaterialCondition[] = [
+      'normal', 'normal', 'good', 'normal', 'normal', 'normal', 'excellent', 'normal', 'normal', 'normal', 'good',
+    ]
+
+    for (const world of ['all-normal', 'good-after-observe', 'mixed-with-excellent'] as const) {
+      let state = createInitialCraftState(recipe, crafter)
+      let last: CraftActionId | null = null
+      let randomDraws = 0
+      let stalledSteps = 0
+      let usedExcellent = false
+      for (let actions = 0; actions < 60 && state.terminal === 'none'; actions++) {
+        const reply = parsePlannerReply(recommend(exports, serializePlannerRequest(
+          last ? { mode: 'continue', action: last } : { mode: 'reset' },
+          createPlannerEpisode(scenario, crafter, state))))
+        expect(reply.action, world).not.toBeNull()
+        last = reply.action as CraftActionId
+        const preview = previewAction(recipe, crafter, state, last)
+        expect(preview.legal, world).toBe(true)
+
+        const drawsCondition = state.condition === 'normal'
+          && (!ACTIONS[last].noStep || ACTIONS[last].rerollsCondition)
+        let nextCondition: MaterialCondition = 'normal'
+        if (drawsCondition && world === 'good-after-observe' && last === 'observe') nextCondition = 'good'
+        if (drawsCondition && world === 'mixed-with-excellent') nextCondition = mixedTape[randomDraws++ % mixedTape.length]!
+        const next = applyObservedOutcome(recipe, crafter, state, last, { success: true, nextCondition }).nextState
+
+        if (state.condition === 'excellent' && !usedExcellent) {
+          expect(last).toBe('preciseTouch')
+          expect(next.quality).toBeGreaterThan(state.quality)
+          expect(next.condition).toBe('poor')
+          usedExcellent = true
+        }
+        const idle = (last === 'observe' || last === 'tricksOfTheTrade')
+          && next.progress === state.progress && next.quality === state.quality && next.durability === state.durability
+        stalledSteps = idle ? stalledSteps + 1 : 0
+        expect(stalledSteps, world).toBeLessThan(3)
+        state = next
+      }
+      expect(state.terminal, world).toBe('completed')
+      if (world === 'mixed-with-excellent') expect(usedExcellent).toBe(true)
+      if (world !== 'all-normal') expect(state.quality, world).toBe(recipe.qualityMax)
+    }
+  }, 15000)
 
   it('solves an unlabelled Class A recipe with the production WASM', async () => {
     const scenario = cosmicExpertScenarioDataByRecipeId(36192)!

@@ -1,6 +1,6 @@
 # 目前狀態
 
-`last_verified: 2026-11-21`（本次核對 A 級任務正式發布、Rust／跨語言 parity 與線上資料；歷史效能與遊戲實證沿用原有界線。）
+`last_verified: 2026-12-28`（本機核對非 Expert 配方球色資料與 Web WASM 回歸。正式部署及歷史實證見各自報告。）
 
 目前採用 v2.4，已接入 Web 與公開 Rust façade；使用者於 2026-09-06 明確指定升版。既有 Expert 範圍的行為等同已拆分的 `exp-time-budgeted-recovery`：以 v2.3 加短收尾為預設，只在有時間壓力時比較額外耐久回復。Web application 為 1.0.0（版本來源為 [Web package](../apps/web/package.json)），根 workspace／Cargo 仍為 0.1.0，API／WASM ABI 為 v3。對外演算法介紹與串接指引已同步；A 級任務與非 Expert 支援已發布正式，發布及 parity 修補見 [正式發布紀錄](../reports/a-grade-production-release-20261121.md)。策略採用與驗證見 [v2.4 採用紀錄](../reports/generic-cosmic-overnight/v240-adoption-20260906.md)。
 
@@ -21,12 +21,12 @@
 | 使用流程 | 任務 catalog、搜尋／篩選、裝備設定檔、四語系、明暗模式、逐步回報、合法替代技能、undo、重置、後續任務導向已接入。 | `apps/web/src/views/`、`apps/web/src/composables/useActiveCraftSession.ts` |
 | 紀錄下載 | 終局可下載 debug session；export 以目前 Web policy 覆蓋 protocol 的歷史預設 identity。 | `CraftSolverView.vue`、`useActiveCraftSession.ts`、`packages/protocol/src/events.ts` |
 | 儲存 | 裝備與偏好持久化；任務資料使用 IndexedDB 快取；進行中的 craft 只在記憶體，reload 不恢復。 | `apps/web/src/composables/`、`apps/web/src/services/missionData.ts`、`missionDataCache.ts` |
-| 資料 | Catalog／family／objective binding 由資料套件生成與維護；目前共 816 配方／90 families、616 個 A 級製作任務；B／C／D 級排除。既有 Expert 評測仍限原 432／50，新增任務不自動繼承歷史品質證據。 | `packages/data/src/cosmicExpertCatalog.ts`、`tools/import-cosmic-expert-recipes/` |
+| 資料 | Catalog／family／objective binding 由資料套件生成與維護。目前共 816 配方／89 families、616 個 A 級製作任務。既有 Expert 評測仍限原 432／50。 | `packages/data/src/cosmicExpertCatalog.ts`、`tools/import-cosmic-expert-recipes/` |
 | 任務資料包 | 台服 7.3 資料補齊法恩娜任務與產物的繁中名稱。來源 revision 和資料版本見 manifest。 | [任務資料 manifest](../apps/web/public/mission-data/manifest.json)、`tools/generate-cosmic-mission-data/` |
 | 任務限時 | Mission bundle format 5 保存總限時；正值為秒數，0 為不限時，缺值不接受；與任務出現時段分開。 | `tools/generate-cosmic-mission-data/`、`apps/web/src/types/missionData.ts` |
 | 任務時間估計 | 第一顆實際回報球色起算；每品項一件，扣除 30 秒預留後平均分配未完成品項。每招估計 5.3 秒；undo、重做與同任務換品項不重設倒數。 | `apps/web/src/services/missionClock.ts`、`useActiveCraftSession.ts` |
 
-全部 A 級製作任務已收錄；首頁說明明示 A 級，保留原有篩選分類。收錄規則、來源與驗證見 [A 級 catalog 報告](../reports/a-grade-cosmic-catalog-20261121.md)。非 Expert 的確認提醒與 Excellent／Poor 支援沿用既有實作；早先 25 families 的固定球色證據見 [支援報告](../reports/nonexpert-cosmic-support-20261121.md)，不外推至本輪新增家族。
+全部 A 級製作任務的收錄證據見 [A 級 catalog 報告](../reports/a-grade-cosmic-catalog-20261121.md)。本機已依 [非 Expert 配方球色更正](../reports/nonexpert-condition-audit-20261228.md) 更正 40 張配方，並重播穩定板。早先使用原始旗標的固定球色結果見 [支援報告](../reports/nonexpert-cosmic-support-20261121.md)。
 
 ## 真正尚未完成或未驗證的部分
 

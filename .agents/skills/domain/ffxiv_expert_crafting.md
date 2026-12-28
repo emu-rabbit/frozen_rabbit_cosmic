@@ -49,7 +49,7 @@ RecipeProfile + CrafterProfile + CraftState
 
 每個配方實際可出現的 conditions 由 catalog binding 決定。未知 condition 或 transition 先 fail closed，不套用其他配方分布。
 
-非 Expert 配方的高品質消耗後強制通常，包含使用特殊球色的非 Expert 配方；Expert 配方保留隨機轉換。此規則依 `IsExpert`，可用球色集合則另由 RecipeLevelTable 宣告。保留球色的 no-step 技能不觸發轉換，重新觀察會消耗球色。工具額外倍率只影響高品質，不套用最高品質。來源與本次驗證界線見 [非 Expert 任務支援](../../../reports/nonexpert-cosmic-support-20261121.md)。
+非 Expert 配方的高品質消耗後強制通常，Expert 配方保留隨機轉換。此規則依 `IsExpert`，可用球色集合由 [catalog 資料契約](data_and_evidence.md) 決定。保留球色的 no-step 技能不觸發轉換，重新觀察會消耗球色。工具額外倍率只影響高品質。來源與驗證界線見 [非 Expert 配方球色更正](../../../reports/nonexpert-condition-audit-20261228.md)。
 
 ## Mechanics 必須逐項驗證
 

@@ -23,14 +23,14 @@ describe('generic Cosmic family matrix plan', () => {
     expect(options.preset).toBe('small')
     expect(options.equipmentIds).toHaveLength(10)
     expect(options.worldIds).toEqual(['balanced-iid', 'normal-heavy-iid'])
-    expect(plan.mechanicsFamilyCount).toBe(90)
-    expect(plan.evaluationScenarioCount).toBe(90)
-    expect(plan.cases).toHaveLength(90 * 10 * 2)
+    expect(plan.mechanicsFamilyCount).toBe(89)
+    expect(plan.evaluationScenarioCount).toBe(89)
+    expect(plan.cases).toHaveLength(89 * 10 * 2)
     expect(plan.arms.map((arm) => `${arm.id}:${arm.risk}`)).toEqual([
       'candidate:balanced',
     ])
-    expect(plan.budget.projectedEpisodes).toBe(1_800)
-    expect(plan.budget.projectedRecommendationCallUpperBound).toBe(144_000)
+    expect(plan.budget.projectedEpisodes).toBe(1_780)
+    expect(plan.budget.projectedRecommendationCallUpperBound).toBe(142_400)
     expect(plan.budget.projectedEpisodes).toBeLessThanOrEqual(plan.budget.configuredEpisodeCap)
     expect(new Set(plan.cases.map((evaluationCase) => evaluationCase.caseId)).size)
       .toBe(plan.cases.length)
@@ -44,14 +44,14 @@ describe('generic Cosmic family matrix plan', () => {
     expect(first.matrixId).toBe(second.matrixId)
     expect(first.cases.map((evaluationCase) => evaluationCase.pairedSeed))
       .toEqual(second.cases.map((evaluationCase) => evaluationCase.pairedSeed))
-    expect(first.cases).toHaveLength(90 * 10 * 4 * 4)
-    expect(first.budget.projectedEpisodes).toBe(14_400)
+    expect(first.cases).toHaveLength(89 * 10 * 4 * 4)
+    expect(first.budget.projectedEpisodes).toBe(14_240)
     expect(first.cases.some((evaluationCase) => evaluationCase.world.role === 'adversarial')).toBe(true)
   })
 
   it('fails before execution when projected work exceeds the configured budget', () => {
     const options = parseMatrixCliOptions(['--max-episodes=999'])
-    expect(() => buildMatrixPlan(options)).toThrow(/projects 1800 episodes/)
+    expect(() => buildMatrixPlan(options)).toThrow(/projects 1780 episodes/)
   })
 
   it('fails closed on unknown, space-separated, empty, and duplicate CLI arguments', () => {
@@ -241,7 +241,7 @@ describe('generic Cosmic family matrix plan', () => {
       )
     }
 
-    expect([...scenarioCountByFamily.values()]).toHaveLength(90)
+    expect([...scenarioCountByFamily.values()]).toHaveLength(89)
     expect([...scenarioCountByFamily.values()].every((count) => count === 1)).toBe(true)
     expect(plan.evaluationScenarios.every(
       (scenario) => scenario.recipeIds.length === scenario.family.recipeIds.length,
