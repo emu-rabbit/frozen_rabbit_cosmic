@@ -5,6 +5,7 @@ import type {
   RecipeProfile,
   SourceMetadata,
 } from '@frozen-rabbit-expert/domain'
+import type { CosmicRecipeRecord } from './cosmicRecipeRecord'
 import type { CraftScenarioDataEntry } from './craftScenarioData'
 import { validateCraftScenarioData } from './craftScenarioData'
 import {
@@ -156,10 +157,10 @@ function conditionSets(flags: number): {
   }
 }
 
-function recipeSource(recipeId: number): SourceMetadata {
+function recipeSource(raw: CosmicRecipeRecord): SourceMetadata {
   return {
     sourceKind: 'datamined',
-    sourceUrl: `https://v2.xivapi.com/api/sheet/Recipe/${recipeId}`,
+    sourceUrl: `https://v2.xivapi.com/api/sheet/Recipe/${raw.recipeId}`,
     sourceRevision: [
       `game-data:${COSMIC_EXPERT_GENERATED_SOURCE.xivapiVersion}`,
       `schema:${COSMIC_EXPERT_GENERATED_SOURCE.xivapiSchema}`,
@@ -175,6 +176,9 @@ function recipeSource(recipeId: number): SourceMetadata {
       '收錄實際 WKS mission 所屬的全部 A 級 100 級製作配方（LevelGroup 4／5／6），不依任務名稱或 IsExpert 排除；B／C／D 級和沒有任務引用的預留配方不收錄。',
       '英文任務名稱由固定 WKSMissionUnit revision 經 WKSMissionRecipe row identity 對應，不以成品名稱猜測任務。',
       '英文名稱與 mechanics 來自固定 game-data/schema snapshot；沒有可信繁體中文資料的項目暫用英文顯示，不自行翻譯。',
+      ...(raw.sourceConditionsFlag === undefined ? [] : [
+        `原始 RecipeLevelTable 球色旗標為 ${raw.sourceConditionsFlag}。依同任務配方資料與玩家回報，使用一般四球色。`,
+      ]),
     ],
   }
 }
@@ -270,7 +274,7 @@ function createRecipe(
     randomConditions: conditions.random,
     qualityOutcome: raw.qualityOutcome,
     conditionProfileId: 'manual-cosmic-condition-selection-v2',
-    source: recipeSource(raw.recipeId),
+    source: recipeSource(raw),
   })
 }
 

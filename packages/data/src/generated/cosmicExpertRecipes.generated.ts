@@ -15,10 +15,10 @@ export const COSMIC_EXPERT_GENERATED_SOURCE = {
   "wksMissionUnitPath": "csv/en/WKSMissionUnit.csv",
   "patch": "7.55",
   "verifiedAt": "2026-07-28",
-  "canonicalContentSha256": "7e59d8c7d37af196a1f6faab1e7c77fdeb514bbabff2a56b09c5c31ec6d58c04",
-  "catalogIdentitySha256": "5a3af8f7015f5ebc4ba4594f38d6f46c873db07d293aa3d35221eea4ac3570f3",
+  "canonicalContentSha256": "6dfb95153958cc1d1548a13af3ab6558f67cbb3a685f4d533b6a927e064bc60c",
+  "catalogIdentitySha256": "6356fe63ffe4fce526164dd0a7445a5f98cbc17f5f192ebb7a09957ea701795e",
   "recipeCount": 816,
-  "mechanicsFamilyCount": 90
+  "mechanicsFamilyCount": 89
 } as const
 
 export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
@@ -11226,11 +11226,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-dd2b68a163fb"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-372e6571694a"
   },
   {
     "recipeId": 36992,
@@ -11264,11 +11265,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-883a601a6daf"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-4c05e8b9368e"
   },
   {
     "recipeId": 36993,
@@ -11568,11 +11570,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": true,
     "qualityOutcome": "hq-chance",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-0c877615694f"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-dc4a012a9cf2"
   },
   {
     "recipeId": 37001,
@@ -12366,11 +12369,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-dd2b68a163fb"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-372e6571694a"
   },
   {
     "recipeId": 37049,
@@ -12404,11 +12408,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-883a601a6daf"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-4c05e8b9368e"
   },
   {
     "recipeId": 37050,
@@ -12708,11 +12713,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": true,
     "qualityOutcome": "hq-chance",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-0c877615694f"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-dc4a012a9cf2"
   },
   {
     "recipeId": 37058,
@@ -13506,11 +13512,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-dd2b68a163fb"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-372e6571694a"
   },
   {
     "recipeId": 37106,
@@ -13544,11 +13551,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-883a601a6daf"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-4c05e8b9368e"
   },
   {
     "recipeId": 37107,
@@ -13848,11 +13856,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": true,
     "qualityOutcome": "hq-chance",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-0c877615694f"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-dc4a012a9cf2"
   },
   {
     "recipeId": 37115,
@@ -14646,11 +14655,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-dd2b68a163fb"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-372e6571694a"
   },
   {
     "recipeId": 37163,
@@ -14684,11 +14694,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-883a601a6daf"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-4c05e8b9368e"
   },
   {
     "recipeId": 37164,
@@ -14988,11 +14999,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": true,
     "qualityOutcome": "hq-chance",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-0c877615694f"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-dc4a012a9cf2"
   },
   {
     "recipeId": 37172,
@@ -15786,11 +15798,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-dd2b68a163fb"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-372e6571694a"
   },
   {
     "recipeId": 37220,
@@ -15824,11 +15837,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-883a601a6daf"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-4c05e8b9368e"
   },
   {
     "recipeId": 37221,
@@ -16128,11 +16142,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": true,
     "qualityOutcome": "hq-chance",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-0c877615694f"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-dc4a012a9cf2"
   },
   {
     "recipeId": 37229,
@@ -16926,11 +16941,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-dd2b68a163fb"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-372e6571694a"
   },
   {
     "recipeId": 37277,
@@ -16964,11 +16980,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-883a601a6daf"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-4c05e8b9368e"
   },
   {
     "recipeId": 37278,
@@ -17268,11 +17285,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": true,
     "qualityOutcome": "hq-chance",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-0c877615694f"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-dc4a012a9cf2"
   },
   {
     "recipeId": 37286,
@@ -18066,11 +18084,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-dd2b68a163fb"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-372e6571694a"
   },
   {
     "recipeId": 37334,
@@ -18104,11 +18123,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-883a601a6daf"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-4c05e8b9368e"
   },
   {
     "recipeId": 37335,
@@ -18408,11 +18428,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": true,
     "qualityOutcome": "hq-chance",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-0c877615694f"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-dc4a012a9cf2"
   },
   {
     "recipeId": 37343,
@@ -19206,11 +19227,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-dd2b68a163fb"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-372e6571694a"
   },
   {
     "recipeId": 37391,
@@ -19244,11 +19266,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-883a601a6daf"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-4c05e8b9368e"
   },
   {
     "recipeId": 37392,
@@ -19548,11 +19571,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": true,
     "qualityOutcome": "hq-chance",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-0c877615694f"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-dc4a012a9cf2"
   },
   {
     "recipeId": 37400,
@@ -20232,11 +20256,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": false,
     "qualityOutcome": "required-quality",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-082ecd212cc6"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-2a5556f6eeac"
   },
   {
     "recipeId": 37524,
@@ -20308,11 +20333,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-f9ae4c31523e"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-c9443c39c9b5"
   },
   {
     "recipeId": 37526,
@@ -20992,11 +21018,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": false,
     "qualityOutcome": "required-quality",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-082ecd212cc6"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-2a5556f6eeac"
   },
   {
     "recipeId": 37560,
@@ -21068,11 +21095,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-f9ae4c31523e"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-c9443c39c9b5"
   },
   {
     "recipeId": 37562,
@@ -21752,11 +21780,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": false,
     "qualityOutcome": "required-quality",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-082ecd212cc6"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-2a5556f6eeac"
   },
   {
     "recipeId": 37596,
@@ -21828,11 +21857,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-f9ae4c31523e"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-c9443c39c9b5"
   },
   {
     "recipeId": 37598,
@@ -22512,11 +22542,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": false,
     "qualityOutcome": "required-quality",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-082ecd212cc6"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-2a5556f6eeac"
   },
   {
     "recipeId": 37632,
@@ -22588,11 +22619,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-f9ae4c31523e"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-c9443c39c9b5"
   },
   {
     "recipeId": 37634,
@@ -23272,11 +23304,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": false,
     "qualityOutcome": "required-quality",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-082ecd212cc6"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-2a5556f6eeac"
   },
   {
     "recipeId": 37668,
@@ -23348,11 +23381,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-f9ae4c31523e"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-c9443c39c9b5"
   },
   {
     "recipeId": 37670,
@@ -24032,11 +24066,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": false,
     "qualityOutcome": "required-quality",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-082ecd212cc6"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-2a5556f6eeac"
   },
   {
     "recipeId": 37704,
@@ -24108,11 +24143,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-f9ae4c31523e"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-c9443c39c9b5"
   },
   {
     "recipeId": 37706,
@@ -24792,11 +24828,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": false,
     "qualityOutcome": "required-quality",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-082ecd212cc6"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-2a5556f6eeac"
   },
   {
     "recipeId": 37740,
@@ -24868,11 +24905,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-f9ae4c31523e"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-c9443c39c9b5"
   },
   {
     "recipeId": 37742,
@@ -25552,11 +25590,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": false,
     "canBeHq": false,
     "qualityOutcome": "required-quality",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-082ecd212cc6"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-2a5556f6eeac"
   },
   {
     "recipeId": 37776,
@@ -25628,11 +25667,12 @@ export const GENERATED_COSMIC_EXPERT_RECIPES: readonly CosmicRecipeRecord[] = [
     "recommendedCraftsmanship": 4740,
     "requiredCraftsmanship": 0,
     "requiredControl": 0,
-    "conditionsFlag": 995,
+    "conditionsFlag": 15,
     "isCollectable": true,
     "canBeHq": false,
     "qualityOutcome": "collectability",
-    "mechanicsFamilyId": "cosmic-expert-mechanics-f9ae4c31523e"
+    "sourceConditionsFlag": 995,
+    "mechanicsFamilyId": "cosmic-expert-mechanics-c9443c39c9b5"
   },
   {
     "recipeId": 37778,

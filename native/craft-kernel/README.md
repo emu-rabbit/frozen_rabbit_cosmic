@@ -10,7 +10,7 @@ Solver v2.4 recommends shorter full-quality finishing routes and can use an opti
 
 The WebAssembly interface is `rust-web-planner-abi-v3`, retaining the exports and seven-cell reply. The existing request body remains valid; an optional `time-budget:<remaining milliseconds>:<expected action milliseconds>` cell may precede the advance cell. Use the v2.4 policy when supplying a time budget. Missing means no deadline pressure; zero remaining time means expired and does not change mechanics completion or the action limit. Replace WASM and the caller's expected ABI/policy together, then start a new session.
 
-Recipes now declare `normal_condition_rules`: set it to `!Recipe.IsExpert` to apply Good→Normal on non-expert recipes. Declare available conditions separately: some non-expert recipes still have special colors. Live Web episode rows use v8 (182 cells), including this rule flag and an 11×11 condition matrix. Historical v7 Expert rows remain readable; update the WASM artifact and ABI expectation together.
+Set `normal_condition_rules` to `!Recipe.IsExpert` to apply Good → Normal on non-Expert recipes. Declare the recipe's effective conditions separately using catalog data. Live Web episode rows use v8 (182 cells), including this rule flag and an 11×11 condition matrix. Historical v7 Expert rows remain readable.
 
 Solver v2.4 is a policy version, not a Cargo package version or a published Git tag. The Cargo package remains `0.1.0`; no crates.io release is implied.
 

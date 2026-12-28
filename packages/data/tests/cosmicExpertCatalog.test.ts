@@ -27,9 +27,23 @@ describe('generated Cosmic Exploration expert recipe catalog', () => {
     expect(bottle.missionNamesEn).toEqual(['EX: Artisanal Craftwork'])
     expect(bottle.recipe.availableConditions).toEqual(['normal', 'good', 'excellent', 'poor'])
     expect(bottle.recipe.randomConditions).toEqual(['normal', 'good', 'excellent'])
-    const special = GENERATED_COSMIC_EXPERT_RECIPES.find(recipe => !recipe.isExpert && recipe.conditionsFlag === 995)!
-    expect(cosmicExpertScenarioDataByRecipeId(special.recipeId)!.recipe.availableConditions).toContain('goodOmen')
-    expect(cosmicExpertScenarioDataByRecipeId(special.recipeId)!.recipe.availableConditions).not.toContain('excellent')
+  })
+
+  it('uses four standard colors for every non-Expert recipe on table 751', () => {
+    const corrected = GENERATED_COSMIC_EXPERT_RECIPES.filter(recipe => !recipe.isExpert && recipe.recipeLevelTableId === 751)
+    expect(corrected).toHaveLength(40)
+    expect(corrected.map(recipe => recipe.recipeId)).toContain(37105)
+    expect(corrected.every(recipe => recipe.sourceConditionsFlag === 995 && recipe.conditionsFlag === 15)).toBe(true)
+    for (const { recipeId } of corrected) {
+      const { recipe } = cosmicExpertScenarioDataByRecipeId(recipeId)!
+      expect(recipe.availableConditions).toEqual(['normal', 'good', 'excellent', 'poor'])
+      expect(recipe.randomConditions).toEqual(['normal', 'good', 'excellent'])
+    }
+
+    const { recipe: insulation } = cosmicExpertScenarioDataByRecipeId(37104)!
+    expect(insulation.isExpert).toBe(true)
+    expect(insulation.randomConditions).toContain('pliant')
+    expect(insulation.availableConditions).not.toContain('excellent')
   })
 
   it('includes unlabelled Class A recipes and excludes D/C/B recipes', () => {
@@ -57,7 +71,7 @@ describe('generated Cosmic Exploration expert recipe catalog', () => {
     expect(catalogIdentitySha256).toBe(COSMIC_EXPERT_GENERATED_SOURCE.catalogIdentitySha256)
     expect(COSMIC_EXPERT_CATALOG_IDENTITY).toBe(catalogIdentitySha256.slice(0, 16))
     expect(COSMIC_EXPERT_CATALOG_VERSION)
-      .toBe('cosmic-expert-catalog-284bb7f44b9c0976-5a3af8f7015f5ebc-v2')
+      .toBe('cosmic-expert-catalog-284bb7f44b9c0976-6356fe63ffe4fce5-v2')
     expect(COSMIC_EXPERT_GENERATED_SOURCE).toMatchObject({
       wksMissionRecipePath: 'csv/en/WKSMissionRecipe.csv',
       wksMissionUnitPath: 'csv/en/WKSMissionUnit.csv',
@@ -119,7 +133,7 @@ describe('generated Cosmic Exploration expert recipe catalog', () => {
   })
 
   it('groups name/job variants into mechanics families without hiding selectable recipes', () => {
-    expect(COSMIC_EXPERT_MECHANICS_FAMILIES).toHaveLength(90)
+    expect(COSMIC_EXPERT_MECHANICS_FAMILIES).toHaveLength(89)
     expect(COSMIC_EXPERT_MECHANICS_FAMILIES.some((family) => family.recipeIds.length >= 8)).toBe(true)
     expect(COSMIC_EXPERT_MECHANICS_FAMILIES.flatMap((family) => family.recipeIds)).toHaveLength(816)
   })

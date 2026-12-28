@@ -29,7 +29,10 @@ export interface CosmicRecipeRecord {
   recommendedCraftsmanship: number
   requiredCraftsmanship: number
   requiredControl: number
+  /** Effective material conditions used by the catalog. */
   conditionsFlag: number
+  /** Raw RecipeLevelTable flag when recipe-level evidence requires a correction. */
+  sourceConditionsFlag?: number
   isCollectable: boolean
   canBeHq: boolean
   qualityOutcome: RecipeProfile['qualityOutcome']

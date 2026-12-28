@@ -1,6 +1,6 @@
 {
   "generator": "frozen-rabbit-expert-mission-data",
-  "version": "ee6c262a106077eea687dff933ea3d58a27be6da1b356396b7483df02cf6183d",
+  "version": "55612c4d7e836c39aefa5193bfe9f762befd9d89cbda47f824114eab0312696c",
   "formatVersion": 5,
   "sources": {
     "teamcraft": {
@@ -36,13 +36,13 @@
       "assetBaseUrl": "https://v2.xivapi.com/api/asset"
     },
     "catalog": {
-      "identity": "5a3af8f7015f5ebc4ba4594f38d6f46c873db07d293aa3d35221eea4ac3570f3",
+      "identity": "6356fe63ffe4fce526164dd0a7445a5f98cbc17f5f192ebb7a09957ea701795e",
       "xivapiVersion": "284bb7f44b9c0976"
     }
   },
   "bundle": {
-    "file": "missions.0d65cba2173490fc6472df8e69be7171a773897d8d7791a4ca3c10109fa36e10.bin",
-    "sha256": "0d65cba2173490fc6472df8e69be7171a773897d8d7791a4ca3c10109fa36e10",
+    "file": "missions.882855f70e3abcc868bbbb6597dea99252e17da11c0605f04ae7dfc37c6d0970.bin",
+    "sha256": "882855f70e3abcc868bbbb6597dea99252e17da11c0605f04ae7dfc37c6d0970",
     "bytes": 56576,
     "jsonBytes": 477925,
     "encoding": "gzip",
@@ -55,20 +55,16 @@
   },
   "updateSummary": {
     "tw": [
-      "補齊未標示高難的 A 級宇宙探索任務，新增 176 個任務與 192 張配方。",
-      "收錄範圍限 A 級，保留原有篩選分類。"
+      "修正 40 張非 Expert 配方的素材狀態，例如避雷針用的穩定板。製作時可以回報最高品質。"
     ],
     "cn": [
-      "补齐未标示高难的 A 级宇宙探索任务，新增 176 个任务和 192 张配方。",
-      "收录范围仅限 A 级，保留原有筛选分类。"
+      "修正 40 张非 Expert 配方的材料状态，例如避雷针用的稳定板。制作时可以回报最高品质。"
     ],
     "en": [
-      "Added 176 Class A Cosmic Exploration missions and 192 recipes without an EX label.",
-      "The catalog includes Class A missions only, with the existing filter categories."
+      "Corrected material conditions for 40 non-Expert recipes, including Lightning Rod Stabilizer. You can now report Excellent when crafting them."
     ],
     "ja": [
-      "EX表記のないAランクのコスモエクスプローラーミッション176件とレシピ192種を追加しました。",
-      "収録範囲はAランクのみとし、既存の絞り込み分類を維持しました。"
+      "通常レシピ40種の素材状態を修正しました。製作中に「最高品質」を報告できます。"
     ]
   },
   "diagnostics": {

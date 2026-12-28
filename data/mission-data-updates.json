@@ -35,6 +35,20 @@
       "EX／EX+のコスモエクスプローラーミッションに含まれる非高難易度レシピ192種を追加しました。"
     ]
   },
+  "fb16992aa8c30bb9c64b2fa19b96994d97d1f37aae4c62a3a9caf9b367f214ed": {
+    "tw": [
+      "修正 40 張非 Expert 配方的素材狀態，例如避雷針用的穩定板。製作時可以回報最高品質。"
+    ],
+    "cn": [
+      "修正 40 张非 Expert 配方的材料状态，例如避雷针用的稳定板。制作时可以回报最高品质。"
+    ],
+    "en": [
+      "Corrected material conditions for 40 non-Expert recipes, including Lightning Rod Stabilizer. You can now report Excellent when crafting them."
+    ],
+    "ja": [
+      "通常レシピ40種の素材状態を修正しました。製作中に「最高品質」を報告できます。"
+    ]
+  },
   "0d5581b07ef769a065995d7871f08581332492ee1985c72b4098b1c4f71a61d5": {
     "tw": [
       "補齊未標示高難的 A 級宇宙探索任務，新增 176 個任務與 192 張配方。",
